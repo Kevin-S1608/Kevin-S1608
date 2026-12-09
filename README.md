@@ -1,4 +1,4 @@
-<!-- S. KEVIN SUNDAR | VISUAL PORTFOLIO -->
+<!-- S KEVIN SUNDAR | VISUAL PORTFOLIO -->
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Kevin-S1608/Kevin-S1608/main/builder-universe-banner.jpg" width="100%" alt="A cinematic neon universe of building, AI, creativity and engineering" />
@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# ✦ S. KEVIN SUNDAR ✦
+# ✦ S KEVIN SUNDAR ✦
 
 ## ⚡ AI & DATA SCIENCE  |  SOFTWARE  |  CREATIVE TECHNOLOGY
 
