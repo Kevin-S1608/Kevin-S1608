@@ -6,13 +6,13 @@
 
 <div align="center">
 
-# S. KEVIN SUNDAR
+# ✦ S. KEVIN SUNDAR ✦
 
-### AI & DATA SCIENCE · SOFTWARE · CREATIVE TECHNOLOGY
+## ⚡ AI & DATA SCIENCE  |  SOFTWARE  |  CREATIVE TECHNOLOGY
 
-**I like turning “what if?” into “it works.”**
+<h2 align="center">I TURN “WHAT IF?” INTO “IT WORKS.”</h2>
 
-*Curiosity gives me the idea. Engineering gives it a shape.*
+<h3 align="center">✧ CURIOUS BY NATURE · CREATIVE BY INSTINCT · BUILDER BY CHOICE ✧</h3>
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 <div align="center">
 
-## ✦ NOT JUST CODE. THINGS WITH A PURPOSE. ✦
+# ✦ NOT JUST CODE. THINGS WITH A PURPOSE. ✦
 
 </div>
 
@@ -75,7 +75,7 @@ My projects move across different worlds: water-quality monitoring with connecte
 
 <div align="center">
 
-## 🚀 THE PROJECT CONSTELLATION
+# 🚀 THE PROJECT CONSTELLATION
 
 *Four different directions. One builder's mindset.*
 
@@ -92,13 +92,13 @@ My projects move across different worlds: water-quality monitoring with connecte
 <tr>
 <td colspan="2">
 
-### 01 / 💧 AquaSense — Smart Water Monitoring
+## 01  ✦  💧 AquaSense — Smart Water Monitoring
 
-**Making invisible water-quality indicators easier to understand.**
+<h3>MAKING INVISIBLE WATER-QUALITY INDICATORS EASIER TO UNDERSTAND.</h3>
 
 A hardware + software concept designed around water-quality monitoring and purification awareness. An ESP32 brings together pH, turbidity, TDS and temperature readings; a Flask backend receives sensor data and stores it in SQLite.
 
-**ESP32 · pH · TDS · Turbidity · DS18B20 · Flask · SQLite**
+<h4>⚙️ ESP32  ·  pH / TDS / TURBIDITY  ·  DS18B20  ·  FLASK  ·  SQLITE</h4>
 
 **The engineering angle:** connecting physical sensor data with a software system and a real sustainability challenge.
 
@@ -112,13 +112,13 @@ A hardware + software concept designed around water-quality monitoring and purif
     <img src="https://raw.githubusercontent.com/Kevin-S1608/CareFlow-AI-Hospital-Operations/main/assets/careflow-banner.svg" width="100%" alt="CareFlow AI — Predict, Optimize, Act" />
   </a>
 
-  ### 02 / 🏥 CareFlow AI
+  ## 02  ✦  🏥 CareFlow AI
 
-  **From reactive dashboards to proactive operations.**
+  <h3>FROM REACTIVE DASHBOARDS TO PROACTIVE OPERATIONS.</h3>
 
   An AI-powered hospital operations command-centre prototype exploring patient-flow insights, queue pressure, bottlenecks, resource recommendations, what-if simulation and a Gemini-powered copilot.
 
-  **React · TypeScript · Gemini · Express · n8n**
+  <h4>⚙️ REACT  ·  TYPESCRIPT  ·  GEMINI  ·  EXPRESS  ·  n8n</h4>
 
   [OPEN PROJECT ↗](https://github.com/Kevin-S1608/CareFlow-AI-Hospital-Operations)
 
@@ -128,13 +128,13 @@ A hardware + software concept designed around water-quality monitoring and purif
     <img src="https://raw.githubusercontent.com/Kevin-S1608/Cozyland-Studio/main/assets/Cozyland_%20A%20Dreamy%20Podcast%20Paradise.png" width="100%" alt="Cozyland Studio — a dreamy podcast paradise" />
   </a>
 
-  ### 03 / ☁️ CozyLand Studio
+  ## 03  ✦  ☁️ CozyLand Studio
 
-  **A creative space where ideas become conversations.**
+  <h3>A CREATIVE SPACE WHERE IDEAS BECOME CONVERSATIONS.</h3>
 
   An AI-powered music podcast experience with two hosts, multilingual creation, voice options, generated artwork, transcripts, chapters and a personal episode library.
 
-  **React · TypeScript · Gemini · Node.js · Firebase**
+  <h4>⚙️ REACT  ·  TYPESCRIPT  ·  GEMINI  ·  NODE.JS  ·  FIREBASE</h4>
 
   [TRY THE LIVE EXPERIENCE ↗](https://cozyland.ai.studio/) · [SOURCE ↗](https://github.com/Kevin-S1608/Cozyland-Studio)
 
@@ -150,13 +150,13 @@ A hardware + software concept designed around water-quality monitoring and purif
 <tr>
 <td colspan="2">
 
-### 04 / ⚡ AI Content Repurposing Automation
+## 04  ✦  ⚡ AI Content Repurposing Automation
 
-**One article in. A complete content pack out.**
+<h3>ONE ARTICLE IN. A COMPLETE CONTENT PACK OUT.</h3>
 
 An n8n + Gemini workflow that takes a public blog URL and creates seven platform-specific content formats in three tones — 21 draft variations — then delivers the pack through Gmail.
 
-**n8n · Google Gemini · AI Agent · Gmail**
+<h4>⚙️ n8n  ·  GOOGLE GEMINI  ·  AI AGENT  ·  GMAIL</h4>
 
 **The automation angle:** designing an end-to-end workflow, not just a single AI prompt.
 
@@ -170,7 +170,7 @@ An n8n + Gemini workflow that takes a public blog URL and creates seven platform
 
 <div align="center">
 
-## 🧪 THE EXPERIMENT LOG
+# 🧪 THE EXPERIMENT LOG
 
 *Smaller builds. Useful foundations. New things learned.*
 
@@ -223,7 +223,7 @@ A Python project focused on checking and verifying URLs.
 
 <div align="center">
 
-## 🧰 MY CURRENT TOOLBOX
+# 🧰 MY CURRENT TOOLBOX
 
 *Technologies I've worked with and continue to grow through projects.*
 
@@ -233,21 +233,21 @@ A Python project focused on checking and verifying URLs.
 <tr>
 <td align="center" width="33%">
 
-### 💻 CODE
+## 💻 CODE
 
 Python · Java · SQL
 
 </td>
 <td align="center" width="33%">
 
-### 🌐 BUILD
+## 🌐 BUILD
 
 Flask · React · REST APIs
 
 </td>
 <td align="center" width="33%">
 
-### 📈 UNDERSTAND
+## 📈 UNDERSTAND
 
 NumPy · Pandas · EDA<br/>Data Visualization
 
@@ -256,21 +256,21 @@ NumPy · Pandas · EDA<br/>Data Visualization
 <tr>
 <td align="center" width="33%">
 
-### 🤖 EXPLORE
+## 🤖 EXPLORE
 
 Machine Learning<br/>Deep Learning · YOLO · BLIP
 
 </td>
 <td align="center" width="33%">
 
-### ✨ CREATE
+## ✨ CREATE
 
 Generative AI · Gemini<br/>n8n Automation
 
 </td>
 <td align="center" width="33%">
 
-### 🔌 CONNECT
+## 🔌 CONNECT
 
 ESP32 · Arduino<br/>MATLAB · Git · SQLite
 
@@ -282,7 +282,7 @@ ESP32 · Arduino<br/>MATLAB · Git · SQLite
 
 <div align="center">
 
-## 🏆 MILESTONES ON THE WAY
+# 🏆 MILESTONES ON THE WAY
 
 </div>
 
@@ -315,7 +315,7 @@ AquaSense · Hardware track journey
 
 <div align="center">
 
-## 🔭 WHAT'S NEXT
+# 🔭 WHAT'S NEXT
 
 **Deeper foundations. Better systems. More meaningful builds.**
 
@@ -323,7 +323,7 @@ I'm currently focused on strengthening Python, AI and Data Science fundamentals 
 
 <br/>
 
-### 💬 THE KIND OF WORK I LOVE
+## 💬 THE KIND OF WORK I LOVE
 
 AI & Data Science · Applied AI · Intelligent automation · Computer vision · Full-stack experiments · Creative technology
 
