@@ -1,24 +1,24 @@
-<!-- THE BUILDER • personal GitHub profile -->
+<!-- S. KEVIN SUNDAR | VISUAL PORTFOLIO -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Kevin-S1608/Kevin-S1608/main/builder-universe-banner.jpg" width="100%" alt="A neon futuristic workspace representing AI, creativity, engineering and building" />
+  <img src="https://raw.githubusercontent.com/Kevin-S1608/Kevin-S1608/main/builder-universe-banner.jpg" width="100%" alt="A cinematic neon universe of building, AI, creativity and engineering" />
 </div>
 
 <div align="center">
 
-# ✦ THE BUILDER ✦
+# S. KEVIN SUNDAR
 
-### Aspiring AI & Data Science Engineer
+### AI & DATA SCIENCE · SOFTWARE · CREATIVE TECHNOLOGY
 
-*Curious by nature. Creative by instinct. An engineer in the making.*
+**I like turning “what if?” into “it works.”**
 
-<br/>
-
-**I turn curiosity into experiments, experiments into projects, and ambitious ideas into useful technology.**
+*Curiosity gives me the idea. Engineering gives it a shape.*
 
 <br/>
 
-[Explore my projects](#-things-im-building) · [My learning journey](#-currently-in-my-lab) · [Connect](#-lets-create-something)
+<a href="https://github.com/Kevin-S1608?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-8B5CF6?style=for-the-badge&labelColor=111827" alt="Explore projects" /></a>
+<a href="https://cozyland.ai.studio/"><img src="https://img.shields.io/badge/EXPERIENCE-COZYLAND-EC4899?style=for-the-badge&labelColor=111827" alt="Experience Cozyland" /></a>
+<a href="https://github.com/Kevin-S1608"><img src="https://img.shields.io/badge/FIND-ME_ON_GITHUB-22D3EE?style=for-the-badge&labelColor=111827" alt="GitHub profile" /></a>
 
 </div>
 
@@ -26,35 +26,47 @@
 
 <div align="center">
 
-### 🪐 A LITTLE ABOUT MY UNIVERSE
+## ✦ NOT JUST CODE. THINGS WITH A PURPOSE. ✦
 
 </div>
 
-I'm a second-year **Artificial Intelligence & Data Science** undergraduate interested in the space where intelligent systems, software, data, and creativity come together.
+I'm a second-year **Artificial Intelligence & Data Science undergraduate** who enjoys working where intelligent systems meet real-world problems and creative ideas.
 
-I learn by building. Sometimes that means connecting sensors to an IoT system; sometimes it means turning an idea into an AI-powered web experience. My favourite part is taking something that starts as *“what if…?”* and working towards making it real.
+My projects move across different worlds: water-quality monitoring with connected hardware, AI-assisted hospital operations, podcast creation, and workflow automation. Different problems, same instinct — understand the need, explore the technology, and build something people can actually interact with.
 
 <table>
 <tr>
 <td align="center" width="25%">
-  <h2>🧠</h2>
-  <b>AI & Data</b><br/>
-  <sub>Learning how machines find patterns and create value.</sub>
+
+### 🧠
+**THINK**
+
+<sub>Explore the problem.<br/>Ask better questions.</sub>
+
 </td>
 <td align="center" width="25%">
-  <h2>🛠️</h2>
-  <b>Building</b><br/>
-  <sub>Turning concepts into working projects.</sub>
+
+### ⚙️
+**BUILD**
+
+<sub>Turn ideas into<br/>working systems.</sub>
+
 </td>
 <td align="center" width="25%">
-  <h2>🎨</h2>
-  <b>Creating</b><br/>
-  <sub>Bringing technology and thoughtful design together.</sub>
+
+### 🎨
+**DESIGN**
+
+<sub>Make technology<br/>clear and usable.</sub>
+
 </td>
 <td align="center" width="25%">
-  <h2>🚀</h2>
-  <b>Growing</b><br/>
-  <sub>Improving through experiments and iteration.</sub>
+
+### 🚀
+**ITERATE**
+
+<sub>Test, learn,<br/>improve, repeat.</sub>
+
 </td>
 </tr>
 </table>
@@ -63,9 +75,104 @@ I learn by building. Sometimes that means connecting sensors to an IoT system; s
 
 <div align="center">
 
-## 🚀 THINGS I'M BUILDING
+## 🚀 THE PROJECT CONSTELLATION
 
-*Ideas made tangible — one project at a time.*
+*Four different directions. One builder's mindset.*
+
+</div>
+
+<table>
+<tr>
+<td colspan="2" align="center">
+  <a href="https://github.com/Kevin-S1608/AquaSense">
+    <img src="https://raw.githubusercontent.com/Kevin-S1608/AquaSense/Website/assets/AquaSense%20Smart%20Water%20Monitoring%20Banner.png" width="100%" alt="AquaSense — Smart Water Monitoring" />
+  </a>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 01 / 💧 AquaSense — Smart Water Monitoring
+
+**Making invisible water-quality indicators easier to understand.**
+
+A hardware + software concept designed around water-quality monitoring and purification awareness. An ESP32 brings together pH, turbidity, TDS and temperature readings; a Flask backend receives sensor data and stores it in SQLite.
+
+**ESP32 · pH · TDS · Turbidity · DS18B20 · Flask · SQLite**
+
+**The engineering angle:** connecting physical sensor data with a software system and a real sustainability challenge.
+
+[OPEN PROJECT ↗](https://github.com/Kevin-S1608/AquaSense)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/Kevin-S1608/CareFlow-AI-Hospital-Operations">
+    <img src="https://raw.githubusercontent.com/Kevin-S1608/CareFlow-AI-Hospital-Operations/main/assets/careflow-banner.svg" width="100%" alt="CareFlow AI — Predict, Optimize, Act" />
+  </a>
+
+  ### 02 / 🏥 CareFlow AI
+
+  **From reactive dashboards to proactive operations.**
+
+  An AI-powered hospital operations command-centre prototype exploring patient-flow insights, queue pressure, bottlenecks, resource recommendations, what-if simulation and a Gemini-powered copilot.
+
+  **React · TypeScript · Gemini · Express · n8n**
+
+  [OPEN PROJECT ↗](https://github.com/Kevin-S1608/CareFlow-AI-Hospital-Operations)
+
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/Kevin-S1608/Cozyland-Studio">
+    <img src="https://raw.githubusercontent.com/Kevin-S1608/Cozyland-Studio/main/assets/Cozyland_%20A%20Dreamy%20Podcast%20Paradise.png" width="100%" alt="Cozyland Studio — a dreamy podcast paradise" />
+  </a>
+
+  ### 03 / ☁️ CozyLand Studio
+
+  **A creative space where ideas become conversations.**
+
+  An AI-powered music podcast experience with two hosts, multilingual creation, voice options, generated artwork, transcripts, chapters and a personal episode library.
+
+  **React · TypeScript · Gemini · Node.js · Firebase**
+
+  [TRY THE LIVE EXPERIENCE ↗](https://cozyland.ai.studio/) · [SOURCE ↗](https://github.com/Kevin-S1608/Cozyland-Studio)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+  <a href="https://github.com/Kevin-S1608/AI-Content-Repurposing-Automation">
+    <img src="https://raw.githubusercontent.com/Kevin-S1608/AI-Content-Repurposing-Automation/main/assets/content-repurposing-banner.svg" width="82%" alt="AI Content Repurposing Automation" />
+  </a>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 04 / ⚡ AI Content Repurposing Automation
+
+**One article in. A complete content pack out.**
+
+An n8n + Gemini workflow that takes a public blog URL and creates seven platform-specific content formats in three tones — 21 draft variations — then delivers the pack through Gmail.
+
+**n8n · Google Gemini · AI Agent · Gmail**
+
+**The automation angle:** designing an end-to-end workflow, not just a single AI prompt.
+
+[OPEN WORKFLOW ↗](https://github.com/Kevin-S1608/AI-Content-Repurposing-Automation)
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 🧪 THE EXPERIMENT LOG
+
+*Smaller builds. Useful foundations. New things learned.*
 
 </div>
 
@@ -73,77 +180,52 @@ I learn by building. Sometimes that means connecting sensors to an IoT system; s
 <tr>
 <td width="50%" valign="top">
 
-### 💧 AquaSense
-**Water quality meets connected technology.**
+**📊 [Dataset Quality Analyzer](https://github.com/Kevin-S1608/dataset-quality-analyzer)**
 
-An IoT-based water quality monitoring, purification and mobile alert concept using sensor data and a Flask backend.
+A Python tool for CSV profiling: missing values, duplicates, potential outliers, data types, a quality score and recommendations.
 
-**ESP32 · Sensors · Flask · SQLite**
-
-[↗ Explore AquaSense](https://github.com/Kevin-S1608/AquaSense)
+**Python · Pandas · NumPy**
 
 </td>
 <td width="50%" valign="top">
 
-### 🏥 CareFlow AI
-**Making hospital operations more connected.**
+**🧠 [Fraud Detection with DNN](https://github.com/Kevin-S1608/FraudDetection-DNN)**
 
-An AI-assisted hospital operations platform exploring patient flow, queues, staffing, resources, alerts and operational insights.
+An exploration of deep-learning approaches to fraud detection.
 
-**React · TypeScript · n8n · Gemini**
-
-[↗ Explore CareFlow AI](https://github.com/Kevin-S1608/CareFlow-AI-Hospital-Operations)
+**Python · Deep Learning**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ☁️ CozyLand Studio
-**A little paradise for AI-powered podcasts.**
+**🖼️ [Image Processing with OpenCV](https://github.com/Kevin-S1608/Image-Processing-OpenCV)**
 
-A creative podcast-generation experience with multilingual output, voice options, artwork, transcripts and chapters.
+Computer-vision and image-processing experiments.
 
-**Google AI Studio · Gemini**
-
-[↗ Open CozyLand](https://cozyland.ai.studio/) · [Source code](https://github.com/Kevin-S1608/Cozyland-Studio)
+**Python · OpenCV**
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ AI Content Repurposing
-**One source. Multiple ways to tell the story.**
+**🔗 [URL Verification System](https://github.com/Kevin-S1608/URL-Verification-System)**
 
-An n8n automation workflow that transforms a blog URL into platform-ready content in different tones.
+A Python project focused on checking and verifying URLs.
 
-**n8n · Gemini · Automation**
-
-[↗ Explore the workflow](https://github.com/Kevin-S1608/AI-Content-Repurposing-Automation)
+**Python**
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-### 🔭 OTHER EXPERIMENTS
-
-</div>
-
-| Project | What I'm exploring |
-|:--|:--|
-| 🧠 [Fraud Detection with DNN](https://github.com/Kevin-S1608/FraudDetection-DNN) | Deep learning approaches to fraud detection |
-| 🖼️ [Image Processing with OpenCV](https://github.com/Kevin-S1608/Image-Processing-OpenCV) | Computer vision and image processing |
-| 🔗 [URL Verification System](https://github.com/Kevin-S1608/URL-Verification-System) | Python-based URL verification |
-| 📊 [Dataset Quality Analyzer](https://github.com/Kevin-S1608/dataset-quality-analyzer) | Dataset quality checks and validation |
-
 ---
 
 <div align="center">
 
-## 🧰 INSIDE MY WORKSHOP
+## 🧰 MY CURRENT TOOLBOX
 
-*Tools I have explored and continue to develop my skills in.*
+*Technologies I've worked with and continue to grow through projects.*
 
 </div>
 
@@ -151,46 +233,46 @@ An n8n automation workflow that transforms a blog URL into platform-ready conten
 <tr>
 <td align="center" width="33%">
 
-**💻 PROGRAMMING**
+### 💻 CODE
 
 Python · Java · SQL
 
 </td>
 <td align="center" width="33%">
 
-**🌐 DEVELOPMENT**
+### 🌐 BUILD
 
 Flask · React · REST APIs
 
 </td>
 <td align="center" width="33%">
 
-**📊 DATA**
+### 📈 UNDERSTAND
 
-NumPy · Pandas · EDA · Visualization
+NumPy · Pandas · EDA<br/>Data Visualization
 
 </td>
 </tr>
 <tr>
 <td align="center" width="33%">
 
-**🤖 INTELLIGENCE**
+### 🤖 EXPLORE
 
-ML · Deep Learning · YOLO · BLIP
-
-</td>
-<td align="center" width="33%">
-
-**✨ AI & AUTOMATION**
-
-Generative AI · Gemini · n8n
+Machine Learning<br/>Deep Learning · YOLO · BLIP
 
 </td>
 <td align="center" width="33%">
 
-**🔌 HARDWARE & TOOLS**
+### ✨ CREATE
 
-ESP32 · Arduino · MATLAB · Git
+Generative AI · Gemini<br/>n8n Automation
+
+</td>
+<td align="center" width="33%">
+
+### 🔌 CONNECT
+
+ESP32 · Arduino<br/>MATLAB · Git · SQLite
 
 </td>
 </tr>
@@ -200,49 +282,61 @@ ESP32 · Arduino · MATLAB · Git
 
 <div align="center">
 
-## 🏅 MOMENTS THAT MATTER
+## 🏆 MILESTONES ON THE WAY
 
 </div>
 
 <table>
 <tr>
 <td align="center" width="50%">
-  <h1>🥇 90%</h1>
-  **NPTEL Gold Medal**<br/>
-  <sub>The Joy of Computing Using Python</sub>
+
+# 🥇 90%
+
+**NPTEL GOLD MEDAL**
+
+The Joy of Computing Using Python
+
 </td>
 <td align="center" width="50%">
-  <h1>💧 TOP 45</h1>
-  **Smart India Hackathon 2026**<br/>
-  <sub>AquaSense — Hardware track journey</sub>
+
+# 💧 TOP 45
+
+**SMART INDIA HACKATHON 2026**
+
+AquaSense · Hardware track journey
+
 </td>
 </tr>
 </table>
+
+**A few more chapters:** NPTEL Soft Skills · IBM Fundamentals of Data Science · Infosys Springboard learning · Gen AI Launchpad (CareFlow AI).
 
 ---
 
 <div align="center">
 
-## 🌱 CURRENTLY IN MY LAB
+## 🔭 WHAT'S NEXT
 
-🧩 Strengthening Python and problem-solving foundations
+**Deeper foundations. Better systems. More meaningful builds.**
 
-📊 Exploring practical AI and Data Science workflows
-
-⚙️ Building with automation, n8n and full-stack tools
-
-🧪 Turning new ideas into useful, well-documented projects
+I'm currently focused on strengthening Python, AI and Data Science fundamentals while expanding my ability to build complete products — from data and automation to the interface people use.
 
 <br/>
 
-## 🤝 LET'S CREATE SOMETHING
+### 💬 THE KIND OF WORK I LOVE
 
-Open to learning opportunities, meaningful collaborations, and projects where curiosity meets practical engineering.
+AI & Data Science · Applied AI · Intelligent automation · Computer vision · Full-stack experiments · Creative technology
 
 <br/>
 
-**Thanks for visiting my little corner of GitHub.**
+**If an idea sounds ambitious, interesting, and useful — I'm probably curious about building it.**
 
-*Stay curious. Keep experimenting. Build what you imagine.* ✨
+<br/>
+
+<a href="https://github.com/Kevin-S1608?tab=repositories"><img src="https://img.shields.io/badge/KEEP_EXPLORING-My_Repositories-8B5CF6?style=for-the-badge&labelColor=111827" alt="Explore my repositories" /></a>
+
+<br/><br/>
+
+*Thanks for stepping into my universe. There's always something under construction.* ✦
 
 </div>
