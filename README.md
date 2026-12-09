@@ -34,7 +34,7 @@ I'm a second-year **Artificial Intelligence & Data Science undergraduate** who e
 
 My projects move across different worlds: water-quality monitoring with connected hardware, AI-assisted hospital operations, podcast creation, and workflow automation. Different problems, same instinct — understand the need, explore the technology, and build something people can actually interact with.
 
-<table>
+<table width="100%" cellpadding="14" cellspacing="0">
 <tr>
 <td align="center" width="25%">
 
@@ -81,7 +81,7 @@ My projects move across different worlds: water-quality monitoring with connecte
 
 </div>
 
-<table>
+<table width="100%" cellpadding="14" cellspacing="0">
 <tr>
 <td colspan="2" align="center">
   <a href="https://github.com/Kevin-S1608/AquaSense">
@@ -143,7 +143,7 @@ A hardware + software concept designed around water-quality monitoring and purif
 <tr>
 <td colspan="2" align="center">
   <a href="https://github.com/Kevin-S1608/AI-Content-Repurposing-Automation">
-    <img src="https://raw.githubusercontent.com/Kevin-S1608/AI-Content-Repurposing-Automation/main/assets/content-repurposing-banner.svg" width="82%" alt="AI Content Repurposing Automation" />
+    <img src="https://raw.githubusercontent.com/Kevin-S1608/AI-Content-Repurposing-Automation/main/assets/content-repurposing-banner.svg" width="100%" alt="AI Content Repurposing Automation" />
   </a>
 </td>
 </tr>
@@ -176,7 +176,7 @@ An n8n + Gemini workflow that takes a public blog URL and creates seven platform
 
 </div>
 
-<table>
+<table width="100%" cellpadding="14" cellspacing="0">
 <tr>
 <td width="50%" valign="top">
 
@@ -229,7 +229,7 @@ A Python project focused on checking and verifying URLs.
 
 </div>
 
-<table>
+<table width="100%" cellpadding="14" cellspacing="0">
 <tr>
 <td align="center" width="33%">
 
@@ -286,7 +286,7 @@ ESP32 · Arduino<br/>MATLAB · Git · SQLite
 
 </div>
 
-<table>
+<table width="100%" cellpadding="14" cellspacing="0">
 <tr>
 <td align="center" width="50%">
 
