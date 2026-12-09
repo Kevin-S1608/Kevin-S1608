@@ -1,102 +1,103 @@
 <!--
-  THE BUILDER — Kevin S1608
-  Personal profile README
+  PROFILE README — THE BUILDER
+  Visual-first. No generic stats widgets, snake animations, or typing banners.
 -->
 
 <div align="center">
 
-  <img src="assets/the-builder-universe.png" alt="The Builder — a visual universe representing AI, engineering, creativity and the projects built by Kevin" width="100%" />
+<img src="https://raw.githubusercontent.com/Kevin-S1608/Kevin-S1608/main/assets/builder-universe.svg" width="100%" alt="Neon Builder Universe — abstract AI, engineering and creativity artwork" />
 
-  <h1>Kevin S1608</h1>
-  <h3>✦ Aspiring AI & Data Science Engineer ✦</h3>
+# ✦ THE BUILDER ✦
 
-  <p>
-    <i>Curious by nature · Creative by instinct · Building with purpose</i>
-  </p>
+### Aspiring AI & Data Science Engineer
 
-  <p>
-    <a href="https://github.com/Kevin-S1608">GitHub</a>
-    &nbsp;✦&nbsp;
-    <a href="https://www.linkedin.com/">LinkedIn</a>
-  </p>
+**Curious by nature. Creative by instinct. An engineer in the making.**
+
+*I turn curiosity into experiments, experiments into projects, and ambitious ideas into useful technology.*
 
 </div>
 
 ---
 
-## ◈ The way I build
+## 🧭 My direction
 
-I learn by making things. I enjoy exploring how AI, data, software and thoughtful design can come together to solve practical problems. My journey moves between experimentation and product-building — from Python foundations to intelligent applications and connected systems.
+I’m a second-year Artificial Intelligence & Data Science undergraduate exploring the space where **AI, software, data, and real-world problem solving** meet.
 
-## ⌘ What I work with
+I enjoy building things that feel useful — from intelligent workflows and creative AI tools to computer-vision concepts and connected hardware systems. I’m currently strengthening my foundations in Python, data science, and full-stack development while learning by making.
 
-<div align="center">
-
-| **AI & Data** | **Development** | **Creative Technology** |
-|:---:|:---:|:---:|
-| Python · NumPy · Pandas | Flask · React · REST APIs | Google AI Studio · Gemini |
-| EDA · Data Visualization | Java · SQL · SQLite | n8n · Generative AI |
-| ML · Deep Learning · YOLO · BLIP | Git · GitHub | Arduino · ESP32 · Sensors |
-
-</div>
-
-## ✧ Selected builds
+## 🚀 Things I’ve brought to life
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>💧 AquaSense</h3>
-      <p>Smart water quality monitoring, purification and mobile alerts — connecting sensor data with a practical monitoring experience.</p>
-      <sub>ESP32 · Water-quality sensors · Flask · SQLite</sub><br/>
-      <a href="https://github.com/Kevin-S1608/AquaSense">Explore project ↗</a>
+      <p><b>Smart water quality monitoring</b></p>
+      <p>An IoT-based water monitoring and alert concept combining ESP32, water-quality sensors, and a Flask backend.</p>
+      <p><sub>ESP32 · Sensors · Flask · SQLite</sub></p>
+      <a href="https://github.com/Kevin-S1608/AquaSense">Explore the project ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>🏥 CareFlow AI</h3>
-      <p>An AI-assisted hospital operations platform exploring coordination, queues, staffing, resource insights and operational support.</p>
-      <sub>React · TypeScript · n8n · Gemini</sub><br/>
-      <a href="https://github.com/Kevin-S1608/CareFlow-AI-Hospital-Operations">Explore project ↗</a>
+      <p><b>AI-assisted hospital operations</b></p>
+      <p>A concept platform for coordinating hospital workflows, queues, resources, alerts, and operational insights.</p>
+      <p><sub>React · TypeScript · n8n · Gemini</sub></p>
+      <a href="https://github.com/Kevin-S1608/CareFlow-AI-Hospital-Operations">Explore the project ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>☁️ CozyLand Studio</h3>
-      <p>An AI-powered podcast creation experience built around turning topics and references into multilingual audio experiences.</p>
-      <sub>Google AI Studio · Gemini · Generative AI</sub><br/>
-      <a href="https://cozyland.ai.studio/">Visit live experience ↗</a>
+      <p><b>A little paradise for AI podcasts</b></p>
+      <p>An AI-powered podcast creation experience with topic-based generation, voice options, multilingual output, artwork, and transcripts.</p>
+      <p><sub>Google AI Studio · Gemini</sub></p>
+      <a href="https://cozyland.ai.studio/">Visit CozyLand ↗</a> · <a href="https://github.com/Kevin-S1608/Cozyland-Studio">Source ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>👁️ Bridging the Visual Gap</h3>
-      <p>An assistive computer-vision concept exploring more accessible digital experiences through visual understanding.</p>
-      <sub>Python · Flask · YOLO · BLIP</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>⚙️ AI Content Repurposing Automation</h3>
-      <p>An n8n + Gemini workflow that transforms a source article into platform-ready content in different tones.</p>
-      <sub>n8n · Gemini · Workflow Automation</sub><br/>
-      <a href="https://github.com/Kevin-S1608/AI-Content-Repurposing-Automation">Explore project ↗</a>
+      <h3>⚡ AI Content Repurposing</h3>
+      <p><b>One idea, many formats</b></p>
+      <p>An n8n workflow that transforms a blog URL into platform-ready content in different tones.</p>
+      <p><sub>n8n · Gemini · Workflow Automation</sub></p>
+      <a href="https://github.com/Kevin-S1608/AI-Content-Repurposing-Automation">Explore the project ↗</a>
     </td>
   </tr>
 </table>
 
+## 🧪 More experiments
+
+- 🧠 [Fraud Detection with DNN](https://github.com/Kevin-S1608/FraudDetection-DNN) — exploring deep-learning approaches to fraud detection.
+- 🖼️ [Image Processing with OpenCV](https://github.com/Kevin-S1608/Image-Processing-OpenCV) — computer-vision and image-processing experiments.
+- 🔗 [URL Verification System](https://github.com/Kevin-S1608/URL-Verification-System) — a Python project focused on URL checks.
+- 📊 [Dataset Quality Analyzer](https://github.com/Kevin-S1608/dataset-quality-analyzer) — exploring dataset quality and validation.
+
+## 🧰 My workshop
+
+<p align="center">
+  <b>🐍 Python</b> &nbsp;·&nbsp; <b>☕ Java</b> &nbsp;·&nbsp; <b>🌐 Flask & REST APIs</b> &nbsp;·&nbsp; <b>⚛️ React</b><br/>
+  <b>📊 NumPy & Pandas</b> &nbsp;·&nbsp; <b>🔎 EDA & Data Visualization</b><br/>
+  <b>🤖 Machine Learning & Deep Learning</b> &nbsp;·&nbsp; <b>👁️ YOLO & BLIP</b><br/>
+  <b>🪄 Generative AI</b> &nbsp;·&nbsp; <b>🔁 n8n</b> &nbsp;·&nbsp; <b>🗄️ SQL & SQLite</b><br/>
+  <b>🔌 ESP32 & Arduino</b> &nbsp;·&nbsp; <b>🧮 MATLAB</b> &nbsp;·&nbsp; <b>🐙 Git & GitHub</b>
+</p>
+
 ## 🏅 Milestones
 
-- **NPTEL — The Joy of Computing Using Python:** 90% · Gold Medal
-- **Smart India Hackathon 2026:** AquaSense advanced through the hardware selection rounds and reached the Top 45.
-- **Gen AI Launchpad:** Built CareFlow AI as part of a collaborative project experience.
-- **Continuous learning:** AI, Python, Data Science, software development and automation.
+- 🥇 **NPTEL — The Joy of Computing Using Python:** 90%, Gold Medal.
+- 💧 **Smart India Hackathon 2026:** AquaSense advanced through the hardware selection rounds and reached the Top 45.
+- 🧠 **Learning in public:** building projects, documenting experiments, and improving one iteration at a time.
 
-## 🌱 Currently growing
+## 🌱 What I’m exploring now
 
-Strengthening my foundations in Python, Java, data structures, quantitative aptitude and practical AI development — while building projects that help me learn by doing.
+- Stronger Python and problem-solving foundations.
+- Practical AI and data science workflows.
+- Full-stack development and automation with n8n.
+- Building portfolio projects that solve clear problems — not just demos.
 
----
+## 🤝 Let’s build something meaningful
+
+I’m interested in learning opportunities, AI & Data Science projects, and collaborations where curiosity meets practical engineering.
 
 <div align="center">
 
-  <h3>✦ Learn something. Build something. Make it matter. ✦</h3>
-
-  <sub>Thanks for exploring my corner of GitHub.</sub>
+**Thanks for stopping by. Keep exploring. Keep building.** ✨
 
 </div>
