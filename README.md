@@ -32,7 +32,7 @@
 
 I'm a second-year **Artificial Intelligence & Data Science undergraduate** who enjoys working where intelligent systems meet real-world problems and creative ideas.
 
-My projects move across different worlds: water-quality monitoring with connected hardware, AI-assisted hospital operations, podcast creation, and workflow automation. Different problems, same instinct — understand the need, explore the technology, and build something people can actually interact with.
+My projects move across different worlds: water-quality monitoring with connected hardware, AI-assisted hospital operations, podcast creation, workflow automation, and data engineering. Different problems, same instinct — understand the need, explore the technology, and build something people can actually interact with.
 
 <table>
 <tr>
@@ -315,11 +315,28 @@ AquaSense · Hardware track journey
 
 <div align="center">
 
+# 🛠️ CURRENTLY BUILDING
+
+**Python for Data Engineering & Automation · Datheon**
+
+</div>
+
+I'm currently working through a project-based internship focused on practical Python data workflows. So far, I've completed and documented:
+
+- **[Web Scraping](https://github.com/Kevin-S1608/Datheon-Web-Scraping)** — collecting structured information from paginated web pages and exporting it to CSV and JSON.
+- **[Automated Data Cleaning](https://github.com/Kevin-S1608/Datheon-Data-Cleaning)** — using Pandas for duplicate handling, validation, invalid-record filtering and data-quality reporting.
+
+**Currently in progress:** continuing with the remaining internship tasks and expanding my data engineering workflow skills.
+
+---
+
+<div align="center">
+
 # 🔭 WHAT'S NEXT
 
 **Deeper foundations. Better systems. More meaningful builds.**
 
-I'm currently focused on strengthening Python, AI and Data Science fundamentals while expanding my ability to build complete products — from data and automation to the interface people use.
+I'm focused on strengthening Python, AI and Data Science fundamentals while expanding my ability to build complete products — from data and automation to the interface people use.
 
 <br/>
 
