@@ -329,7 +329,7 @@ Completed all three project milestones as part of the Datheon internship, bringi
 
 **All three milestones completed.** The consolidated repository brings the internship work together in one place:
 
-[VIEW THE COMPLETE DATHEON INTERNSHIP REPOSITORY ↗](https://github.com/Kevin-S1608/Datheon-Python-Data-Engineering-Internship)
+[VIEW THE COMPLETE DATHEON INTERNSHIP REPOSITORY ↗](https://github.com/Kevin-S1608/Datheon_Python_for_Data_Engineering_and_Automation_Internship)
 
 ---
 
