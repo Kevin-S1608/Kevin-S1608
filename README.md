@@ -321,12 +321,15 @@ AquaSense · Hardware track journey
 
 </div>
 
-I'm currently working through a project-based internship focused on practical Python data workflows. So far, I've completed and documented:
+Completed all three project milestones as part of the Datheon internship, bringing together practical Python data workflows:
 
-- **[Web Scraping](https://github.com/Kevin-S1608/Datheon-Web-Scraping)** — collecting structured information from paginated web pages and exporting it to CSV and JSON.
-- **[Automated Data Cleaning](https://github.com/Kevin-S1608/Datheon-Data-Cleaning)** — using Pandas for duplicate handling, validation, invalid-record filtering and data-quality reporting.
+- **[Task 1 — Web Scraping](https://github.com/Kevin-S1608/Datheon-Web-Scraping)** — extracted 1,000 book records from paginated web pages and exported structured data to CSV and JSON.
+- **[Task 2 — Automated Data Cleaning](https://github.com/Kevin-S1608/Datheon-Data-Cleaning)** — applied Pandas-based cleaning, duplicate handling, validation and data-quality reporting.
+- **Task 3 — Automated ETL Pipeline** — built an end-to-end data workflow using Python and Pandas, SQLite database integration, logging and scheduled reporting.
 
-**Currently in progress:** continuing with the remaining internship tasks and expanding my data engineering workflow skills.
+**All three milestones completed.** The consolidated repository brings the internship work together in one place:
+
+[VIEW THE COMPLETE DATHEON INTERNSHIP REPOSITORY ↗](https://github.com/Kevin-S1608/Datheon-Python-Data-Engineering-Internship)
 
 ---
 
