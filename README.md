@@ -325,7 +325,7 @@ Completed all three project milestones as part of the Datheon internship, bringi
 
 - **[Task 1 — Web Scraping](https://github.com/Kevin-S1608/Datheon-Web-Scraping)** — extracted 1,000 book records from paginated web pages and exported structured data to CSV and JSON.
 - **[Task 2 — Automated Data Cleaning](https://github.com/Kevin-S1608/Datheon-Data-Cleaning)** — applied Pandas-based cleaning, duplicate handling, validation and data-quality reporting.
-- **Task 3 — Automated ETL Pipeline** — built an end-to-end data workflow using Python and Pandas, SQLite database integration, logging and scheduled reporting.
+- **[Task 3 — Automated ETL Pipeline](https://github.com/Kevin-S1608/Datheon-Automated-ETL-Pipeline)** — built an end-to-end data workflow using Python and Pandas, SQLite database integration, logging and scheduled reporting.
 
 **All three milestones completed.** The consolidated repository brings the internship work together in one place:
 
